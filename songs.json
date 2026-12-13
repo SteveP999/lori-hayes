@@ -15,15 +15,16 @@
     "audioSrc": "https://www.dropbox.com/scl/fi/o7pr6597qtyokfj34tco8/lori-hayes-dont-cost-nuthin-mp3.mp3?rlkey=pl7tvgs4ngb96xtkiiqh3paim&st=c5gun209&raw=1",
     "videos": [
       {
-        "title": "Official Lyric Video",
         "youtube": "https://youtu.be/ngkxU-BjJIM",
+        "title": "Official Video",
         "order": 1
       }
     ],
     "includeOnRadio": true,
     "includeOnHomepage": false,
     "explicit": false,
-    "tags": []
+    "tags": [],
+    "streaming": {}
   },
   {
     "id": "lori-hayes-walk-away-clean",
@@ -43,7 +44,8 @@
     "includeOnRadio": true,
     "includeOnHomepage": false,
     "explicit": false,
-    "tags": []
+    "tags": [],
+    "streaming": {}
   },
   {
     "id": "lori-hayes-don-t-need-permission",
@@ -53,7 +55,7 @@
     "album": "Wild Heart",
     "trackNumber": 3,
     "albumOrder": 3,
-    "albumCover": "",
+    "albumCover": "images/covers/lori-hayes-wild-heart-ALBUM-cover.png",
     "type": "single",
     "isLatest": false,
     "cover": "images/covers/lori-hayes-don-t-need-permission-cover.png",
@@ -64,7 +66,11 @@
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "lori-hayes-closer",
@@ -74,7 +80,7 @@
     "album": "Wild Heart",
     "trackNumber": 4,
     "albumOrder": 4,
-    "albumCover": "",
+    "albumCover": "images/covers/lori-hayes-wild-heart-ALBUM-cover.png",
     "type": "single",
     "isLatest": true,
     "cover": "images/covers/lori-hayes-closer-cover.png",
