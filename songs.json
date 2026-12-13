@@ -78,13 +78,17 @@
     "type": "single",
     "isLatest": true,
     "cover": "images/covers/lori-hayes-closer-cover.png",
-    "audio": "https://www.dropbox.com/scl/fi/l9y2hjcom0knqiftk2oyk/Lori-Hayes-Closer-V2-Acoustic-Master.mp3?rlkey=6zl4qhwcvj9dqj0snl1yudtj0&raw=1",
-    "audioSrc": "https://www.dropbox.com/scl/fi/l9y2hjcom0knqiftk2oyk/Lori-Hayes-Closer-V2-Acoustic-Master.mp3?rlkey=6zl4qhwcvj9dqj0snl1yudtj0&raw=1",
+    "audio": "https://www.dropbox.com/scl/fi/2mu7bsy8sa6ccm08zr290/Lori-Hayes-Closer-V1-Single-Master.mp3?rlkey=zw39hpn20yiq9ynynv2n6sdq8&raw=1",
+    "audioSrc": "https://www.dropbox.com/scl/fi/2mu7bsy8sa6ccm08zr290/Lori-Hayes-Closer-V1-Single-Master.mp3?rlkey=zw39hpn20yiq9ynynv2n6sdq8&raw=1",
     "videos": [],
     "includeOnRadio": false,
     "includeOnHomepage": true,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   }
 ]
